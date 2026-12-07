@@ -7,6 +7,7 @@ My daily LeetCode problem-solving journey and solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0162-find-peak-element](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0217-contains-duplicate](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -30,4 +31,8 @@ My daily LeetCode problem-solving journey and solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0162-find-peak-element](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 <!---LeetCode Topics End-->
