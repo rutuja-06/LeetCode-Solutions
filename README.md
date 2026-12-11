@@ -10,6 +10,7 @@ My daily LeetCode problem-solving journey and solutions
 | [0162-find-peak-element](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0217-contains-duplicate](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
+| [0704-binary-search](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -39,6 +40,7 @@ My daily LeetCode problem-solving journey and solutions
 | ------- | ------- |
 | [0162-find-peak-element](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0704-binary-search](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0704-binary-search/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
