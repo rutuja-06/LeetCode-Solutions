@@ -10,7 +10,7 @@
  */
 class Solution {
     public ListNode mergeTwoLists(ListNode list1, ListNode list2) {
-        ListNode dummy = new ListNode(-1);
+        ListNode dummy = new ListNode(0);
         ListNode current = dummy;
 
         while (list1 != null && list2 != null) {
@@ -22,8 +22,8 @@ class Solution {
                 list2 = list2.next;
             }
             current = current.next;
-        }
 
+        }
         current.next = (list1 != null) ? list1 : list2;
         return dummy.next;
     }
