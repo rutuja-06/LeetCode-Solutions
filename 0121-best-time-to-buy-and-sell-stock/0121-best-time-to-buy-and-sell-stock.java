@@ -5,7 +5,8 @@ class Solution {
         for (int i = 1; i < prices.length; i++) {
             if (prices[i] < minPrice) {
                 minPrice = prices[i];
-            }else if(maxProfit < prices[i] - minPrice){
+            } 
+            if(maxProfit < prices[i] - minPrice){
                 maxProfit = prices[i] - minPrice;
             }
         }
