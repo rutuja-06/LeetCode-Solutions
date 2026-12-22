@@ -6,6 +6,7 @@ My daily LeetCode problem-solving journey and solutions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0049-group-anagrams](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0074-search-a-2d-matrix](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0074-search-a-2d-matrix/) | Medium |
@@ -44,6 +45,7 @@ My daily LeetCode problem-solving journey and solutions
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 | [0015-3sum](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0141-linked-list-cycle/) | Easy |
@@ -98,4 +100,8 @@ My daily LeetCode problem-solving journey and solutions
 | [0003-longest-substring-without-repeating-characters](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0424-longest-repeating-character-replacement](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0567-permutation-in-string](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0567-permutation-in-string/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->
