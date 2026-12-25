@@ -132,4 +132,20 @@ My daily LeetCode problem-solving journey and solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0238-product-of-array-except-self](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
+## Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
+## Depth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
+## Breadth-First Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
+## Binary Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0226-invert-binary-tree](https://github.com/rutuja-06/LeetCode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 <!---LeetCode Topics End-->
