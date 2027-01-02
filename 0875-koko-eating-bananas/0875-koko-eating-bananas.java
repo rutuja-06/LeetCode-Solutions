@@ -1,11 +1,11 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
-        int left = 1;
         int max = 0;
         for (int pile : piles) {
             max = Math.max(max, pile);
         }
 
+        int left = 1;
         int right = max;
         int ans = max;
 
